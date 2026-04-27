@@ -7,7 +7,7 @@
 #include <FastLED.h>
 
 // ── Uptime Kuma ───────────────────────────────────
-#define API_URL    "https://store.nayeshtal.uk/api/status-page/heartbeat/pranay"
+#define API_URL    "##"
 
 // ── Hardware (Seeed XIAO ESP32C6) ─────────────────
 #define NUM_LEDS    3
